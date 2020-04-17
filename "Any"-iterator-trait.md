@@ -8,9 +8,10 @@ This method will call after `CreateIterator` initialize the iterator data.
 
 The default implementation does nothing.
 
-### `"Dispose"[]`
+#### `"Dispose"[]`
 
+Use this method to close or release unmanaged resources.
 
-### `"SummaryItems"[]`
+#### `"SummaryItems"[]`
 
  
