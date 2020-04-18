@@ -12,7 +12,7 @@ i@"Collect"
 
 ## [Traits](https://github.com/miRoox/LazyList/wiki/Iterator-traits)
 
-* [`"Any"`](https://github.com/miRoox/LazyList/wiki/%22Any%22-iterator-trait)
+* [`"Any"`](https://github.com/miRoox/LazyList/wiki/Any-iterator-trait)
 * `"Copyable"`
 * `"Forward"`
 * `"Peekable"`
