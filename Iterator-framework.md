@@ -10,9 +10,9 @@ i@"Collect"
 (*Out[]= {2, 3, 5, 7, 11, 13, 17, 19, 23, 29}*)
 ```
 
-## Traits
+## [Traits](https://github.com/miRoox/LazyList/wiki/Iterator-traits)
 
-* `"Any"`
+* [`"Any"`](https://github.com/miRoox/LazyList/wiki/%22Any%22-iterator-trait)
 * `"Copyable"`
 * `"Forward"`
 * `"Peekable"`
