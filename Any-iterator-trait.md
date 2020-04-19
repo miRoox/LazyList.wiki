@@ -16,6 +16,6 @@ The default implementation does nothing.
 
 #### `"SummaryItems"[]`
 
-This method return an association that determines the items that should be displayed on the Summary Box.
+This method returns an association that determines the items that should be displayed on the Summary Box.
 
 The default implementation shows the type of the iterator and whether it has been dropped.
