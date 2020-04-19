@@ -2,7 +2,7 @@
 
 **DO NOT** implement this trait if the iterator manages exclusive resources.
 
-Supertrait: [`"Any"`](https://github.com/miRoox/LazyList/wiki/Any-iterator-trait)
+Supertraits: [`"Any"`](https://github.com/miRoox/LazyList/wiki/Any-iterator-trait)
 
 ## Provided methods
 
