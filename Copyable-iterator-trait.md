@@ -8,6 +8,6 @@
 
 #### `"Copy"[]`
 
-Returns a copy of the value.
+Returns a copy of the iterator.
 
 The default implementation copies the entire data field of the iterator.
