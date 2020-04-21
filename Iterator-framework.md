@@ -13,9 +13,9 @@ i@"Collect"
 ## [Traits](https://github.com/miRoox/LazyList/wiki/Iterator-traits)
 
 * [`"Any"`](https://github.com/miRoox/LazyList/wiki/Any-iterator-trait)
-* `"Copyable"`
-* `"Forward"`
-* `"Peekable"`
+* [`"Copyable"`](https://github.com/miRoox/LazyList/wiki/Copyable-iterator-trait)
+* [`"Forward"`](https://github.com/miRoox/LazyList/wiki/Forward-iterator-trait)
+* [`"Peekable"`](https://github.com/miRoox/LazyList/wiki/Peekable-iterator-trait)
 * `"Bidirectional"`
 * `"ExactSize"`
 
