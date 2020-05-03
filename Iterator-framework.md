@@ -24,16 +24,11 @@ DeclareIterator["Primes", <|"Next"->2|>]
 
 (* Then, we implement "Any" for our "Primes": *)
 ImplementIterator["Primes", "Any", {
-  "Setup"[args___] :> setup[$IteratorData, args],
   "SummaryItems"[] :> <|
     "Type: " -> $IteratorType,
-    "Element: " -> DynamicIteratorItem@Dynamic@$IteratorData[["Next"]]
+    "Next: " -> DynamicIteratorItem@Dynamic@$IteratorData[["Next"]]
   |>
 }]
-
-(* "Primes" are created without any parameters*)
-SetAttributes[setup, HoldFirst];
-setup[_, args___]:=IteratorSetupArgumentsCheck["Constant", Length@{args}, 0]
 
 (* Implement "Forward" iterator for our "Primes": *)
 ImplementIterator["Primes", "Forward", {
