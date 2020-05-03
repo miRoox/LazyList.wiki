@@ -5,7 +5,7 @@ The iterator framework provides a lightweight extensible typed object system. Ev
 Use `CreateIterator` to create an iterator and `@` to access iterator methods. For example:
 
 ```mathematica
-i=CreatIterator["Successors", NextPrime, 2]@"Take"[10];
+i=CreateIterator["Successors", NextPrime, 2]@"Take"[10];
 i@"Collect"
 (*Out[]= {2, 3, 5, 7, 11, 13, 17, 19, 23, 29}*)
 ```
