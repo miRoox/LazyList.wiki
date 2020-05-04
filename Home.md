@@ -1,1 +1,1 @@
-*LazyList* is a Wolfram language package for lazy evaluation of lists, including an [extensible iterator framework](https://github.com/miRoox/LazyList/wiki/Iterator-framework) and a lazy range representation.
+*LazyList* is a Wolfram language package for lazy evaluation of lists, including an [extensible iterator framework](https://github.com/miRoox/LazyList/wiki/Iterator-framework) and a [lazy range representation](https://github.com/miRoox/LazyList/wiki/LazyRange).
