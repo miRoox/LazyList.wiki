@@ -2,7 +2,7 @@ The iterator framework provides a lightweight extensible typed object system. Ev
 
 ## Basic usage
 
-Use `CreateIterator` to create an iterator and `@` to access iterator methods. For example:
+Use [`CreateIterator`](https://github.com/miRoox/LazyList/wiki/CreateIterator) to create an iterator and `@` to access iterator methods. For example:
 
 ```mathematica
 i=CreateIterator["Successors", NextPrime, 2]@"Take"[10];
