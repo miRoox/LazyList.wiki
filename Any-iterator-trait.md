@@ -6,7 +6,7 @@
 
 Setups the initializer data according to `args`.
 
-It will be called when `CreateIterator[type, args……]`.
+It will be called when [`CreateIterator[type, args……]`](https://github.com/miRoox/LazyList/wiki/CreateIterator).
 
 The default implementation does nothing but check whether there is no parameter input.
 
