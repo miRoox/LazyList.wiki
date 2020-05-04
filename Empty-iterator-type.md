@@ -1,0 +1,1 @@
+`"Empty"` is an iterator that yields nothing.
