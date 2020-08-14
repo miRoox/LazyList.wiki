@@ -2,11 +2,20 @@ The iterator framework provides a lightweight extensible typed object system. Ev
 
 ## Basic usage
 
-Use [`CreateIterator`](https://github.com/miRoox/LazyList/wiki/CreateIterator) to create an iterator and `/*` to access iterator methods. For example:
+Use [`CreateIterator`](https://github.com/miRoox/LazyList/wiki/CreateIterator) to create an iterator and `@` to access iterator methods. For example:
 
 ```mathematica
-i=CreateIterator["Successors",Log,100]/*"TakeWhile"[Positive];
+i=CreateIterator["Successors",Log,100]@"TakeWhile"[Positive];
 i@"Collect"
+(*Out[]= {100, Log[100], Log[Log[100]], Log[Log[Log[100]]]}*)
+```
+
+You can also use `/*` to chain the iterator methods:
+
+```mathematica
+CreateIterator["Successors",Log,100]/*
+  "TakeWhile"[Positive]/*
+  "Collect"
 (*Out[]= {100, Log[100], Log[Log[100]], Log[Log[Log[100]]]}*)
 ```
 
